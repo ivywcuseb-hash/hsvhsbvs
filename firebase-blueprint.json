@@ -1,0 +1,176 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Authenticated user profile, quotas, personalization, and role",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "assistantName": { "type": "string" },
+        "preferredLanguage": { "type": "string" },
+        "role": { "type": "string", "enum": ["user", "admin"] },
+        "status": { "type": "string", "enum": ["active", "suspended"] },
+        "dailyLimit": { "type": "integer" },
+        "usageCountToday": { "type": "integer" },
+        "usageDayKey": { "type": "string" },
+        "totalRequests": { "type": "integer" },
+        "voiceAutoSpeak": { "type": "boolean" },
+        "notificationsEnabled": { "type": "boolean" },
+        "privacySaveCloud": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "email",
+        "displayName",
+        "assistantName",
+        "preferredLanguage",
+        "role",
+        "status",
+        "dailyLimit",
+        "usageCountToday",
+        "usageDayKey",
+        "totalRequests",
+        "voiceAutoSpeak",
+        "notificationsEnabled",
+        "privacySaveCloud",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized admin role marker keyed by user UID",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "grantedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "email", "grantedBy", "createdAt"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "User-owned synced AI conversation metadata",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "lastMessagePreview": { "type": "string" },
+        "messageCount": { "type": "integer" },
+        "modelMode": { "type": "string" },
+        "persona": { "type": "string" },
+        "webSearchEnabled": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "title",
+        "lastMessagePreview",
+        "messageCount",
+        "modelMode",
+        "persona",
+        "webSearchEnabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ChatMessageEntity": {
+      "title": "ChatMessageEntity",
+      "description": "Individual message inside a user conversation",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "isUser": { "type": "boolean" },
+        "text": { "type": "string" },
+        "modelLabel": { "type": "string" },
+        "sources": { "type": "array" },
+        "hasAttachment": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "isUser", "text", "hasAttachment", "createdAt"]
+    },
+    "SystemLog": {
+      "title": "SystemLog",
+      "description": "Sanitized diagnostic/error log entry",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "category": { "type": "string" },
+        "message": { "type": "string" },
+        "screen": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "category", "message", "screen", "createdAt"]
+    },
+    "AppConfigLimits": {
+      "title": "AppConfigLimits",
+      "description": "Global admin-controlled platform limits and feature toggles",
+      "type": "object",
+      "properties": {
+        "defaultDailyLimit": { "type": "integer" },
+        "maintenanceMode": { "type": "boolean" },
+        "webSearchAllowed": { "type": "boolean" },
+        "voiceConversationAllowed": { "type": "boolean" },
+        "announcement": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "defaultDailyLimit",
+        "maintenanceMode",
+        "webSearchAllowed",
+        "voiceConversationAllowed",
+        "announcement",
+        "updatedAt"
+      ]
+    },
+    "AdminAuditLog": {
+      "title": "AdminAuditLog",
+      "description": "Immutable admin operational audit log",
+      "type": "object",
+      "properties": {
+        "adminUid": { "type": "string" },
+        "action": { "type": "string" },
+        "targetUid": { "type": "string" },
+        "details": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["adminUid", "action", "details", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccount" },
+      "description": "User profiles, quotas, preferences, and roles"
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Admin role documents"
+    },
+    "/users/{userId}/conversations/{convId}": {
+      "schema": { "$ref": "#/entities/Conversation" },
+      "description": "User conversation headers"
+    },
+    "/users/{userId}/conversations/{convId}/messages/{msgId}": {
+      "schema": { "$ref": "#/entities/ChatMessageEntity" },
+      "description": "Messages belonging to a user conversation"
+    },
+    "/systemLogs/{logId}": {
+      "schema": { "$ref": "#/entities/SystemLog" },
+      "description": "Sanitized application error logs"
+    },
+    "/appConfig/{docId}": {
+      "schema": { "$ref": "#/entities/AppConfigLimits" },
+      "description": "Global platform configuration and rate limits"
+    },
+    "/adminLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AdminAuditLog" },
+      "description": "Admin audit trail"
+    }
+  }
+}

@@ -1,0 +1,283 @@
+<resources>
+    <string name="app_name">المطور قصي كاظم منديل</string>
+    <string name="brand_subtitle">رفيقك اليومي للكتابة والعمل والدراسة</string>
+    <string name="developer_credit">تصميم وبرمجة: قصي كاظم منديل • العراق</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">المحادثة</string>
+    <string name="nav_studio">الأدوات</string>
+    <string name="nav_vision">العدسة</string>
+    <string name="nav_toolkit">حقيبتي</string>
+
+    <!-- Iraqi Toolkit & Offline Utilities -->
+    <string name="save_to_notes_desc">حفظ في دفترك الشخصي</string>
+    <string name="saved_to_notes_toast">انحفظت بدفترك الشخصي</string>
+    <string name="toolkit_header_badge">يعمل بدون إنترنت 100%</string>
+    <string name="toolkit_notes_title">دفتري الشخصي والمهام</string>
+    <string name="toolkit_notes_hint">اكتب ملاحظة، شغلة، دين، أو فكرة لحفظها...</string>
+    <string name="toolkit_notes_empty">دفترك فارغ حالياً — اكتب أي ملاحظة أو احفظ ردود المحادثة هنا.</string>
+    <string name="toolkit_calc_title">حاسبة السوق العراقي والطلبة</string>
+    <string name="toolkit_timer_title">مؤقّت الدراسة والمسبحة</string>
+    <string name="toolkit_device_title">فحص الهاتف الحقيقي والطوارئ</string>
+    <string name="toolkit_emergency_title">أرقام الطوارئ في العراق</string>
+
+    <!-- Top Bar & Theme -->
+    <string name="toggle_theme_desc">تبديل المظهر الفاتح والداكن</string>
+    <string name="appearance_mode_label">مظهر التطبيق (ليلي / نهاري)</string>
+    <string name="app_theme_gallery_label">ثيمات وتصميم التطبيق الكامل</string>
+    <string name="app_theme_gallery_subtitle">اختر ثيماً يغيّر الألوان والخلفيات وشكل الواجهة بالكامل</string>
+    <string name="theme_day_mode">نهاري</string>
+    <string name="theme_night_mode">ليلي</string>
+    <string name="theme_eye_comfort_mode">راحة العين</string>
+    <string name="eye_comfort_desc">تبديل الوضع الليلي المريح للعين</string>
+    <string name="eye_comfort_title">الوضع الليلي المريح للعين</string>
+    <string name="eye_comfort_subtitle">إضاءة دافئة تقلل إجهاد العين أثناء القراءة ليلاً</string>
+    <string name="eye_comfort_active">وضع الراحة</string>
+    <string name="display_size_desc">حجم الخط والعرض</string>
+    <string name="size_small">صغير</string>
+    <string name="size_normal">عادي</string>
+    <string name="size_large">كبير</string>
+    <string name="size_xlarge">كبير جداً</string>
+    <string name="clear_chat_desc">محادثة جديدة</string>
+    <string name="share_chat_label">مشاركة</string>
+    <string name="share_chat_desc">تصدير ومشاركة المحادثة</string>
+    <string name="share_chat_sheet_title">تصدير ومشاركة المحادثة</string>
+    <string name="share_chat_sheet_subtitle">%1$d رسالة • اختر صيغة التصدير المناسبة</string>
+    <string name="export_chat_txt_title">ملف نصي (.txt)</string>
+    <string name="export_chat_txt_desc">مستند نصي مرتب يدعم العربية وقابل للنسخ</string>
+    <string name="export_chat_image_title">صورة للمحادثة (.png)</string>
+    <string name="export_chat_image_desc">لقطة أنيقة بألوان التطبيق جاهزة للمشاركة</string>
+    <string name="export_chat_preparing">جاري تجهيز الملف...</string>
+    <string name="share_chat_error">تعذر تصدير المحادثة حالياً، حاول مجدداً.</string>
+    <string name="export_sender_user">أنت</string>
+    <string name="export_sender_assistant">المطور قصي كاظم منديل</string>
+    <string name="export_attached_photo_label">[صورة مرفقة]</string>
+    <string name="export_date_prefix">تاريخ التصدير:</string>
+    <string name="export_chat_subtitle_prefix">سجل المحادثة</string>
+    <string name="export_truncated_notice">تم تضمين أحدث %1$d رسالة من المحادثة</string>
+    <string name="copy_text_desc">نسخ النص</string>
+    <string name="copied_toast">تم النسخ</string>
+    <string name="share_text_desc">مشاركة النص</string>
+    <string name="speak_text_desc">قراءة صوتية</string>
+    <string name="stop_speak_desc">إيقاف القراءة</string>
+    <string name="speech_preparing">جاري تحضير الصوت...</string>
+    <string name="speech_playing">جاري القراءة...</string>
+    <string name="speech_volume_muted">صوت الوسائط مكتوم، ارفع مستوى الصوت للاستماع.</string>
+    <string name="speech_failed_toast">تعذر تشغيل الصوت حالياً، تحقق من الاتصال وأعد المحاولة.</string>
+    <string name="exit_app_desc">الخروج من التطبيق</string>
+    <string name="exit_app_label">إغلاق التطبيق</string>
+    <string name="exit_dialog_title">إغلاق التطبيق</string>
+    <string name="exit_dialog_message">هل تريد الخروج من التطبيق الآن؟</string>
+    <string name="exit_confirm">خروج</string>
+    <string name="exit_cancel">إلغاء</string>
+
+    <!-- Settings & Engine Sheet -->
+    <string name="ai_hub_desc">إعدادات المطور قصي كاظم منديل</string>
+    <string name="ai_hub_title">إعدادات المطور قصي كاظم منديل</string>
+    <string name="ai_hub_subtitle">تحكم بالسرعة، أسلوب الكلام، والمظهر</string>
+    <string name="ai_connection_label">واي فاي الهاتف وحالة الخدمة</string>
+    <string name="ai_test_connection">فحص سرعة الاستجابة</string>
+    <string name="ai_testing_connection">جاري التحقق من الخادم...</string>
+    <string name="ai_connected_badge">متصل</string>
+    <string name="wifi_status_connected">واي فاي الهاتف متصل</string>
+    <string name="wifi_status_cellular">متصل ببيانات الهاتف</string>
+    <string name="wifi_status_ethernet">متصل بشبكة سلكية</string>
+    <string name="wifi_status_other">متصل بالشبكة</string>
+    <string name="wifi_status_offline">لا يوجد اتصال بالإنترنت</string>
+    <string name="wifi_status_disabled">واي فاي الهاتف مطفأ</string>
+    <string name="wifi_open_settings">فتح الواي فاي</string>
+    <string name="wifi_settings_button">إعدادات واي فاي الهاتف</string>
+    <string name="wifi_settings_unavailable">تعذر فتح إعدادات الواي فاي على هذا الجهاز.</string>
+    <string name="wifi_signal_bars">الإشارة %1$d/4</string>
+    <string name="wifi_speed_mbps">%1$d Mbps</string>
+    <string name="wifi_offline_banner">شبكة الهاتف غير متصلة حالياً. شغّل الواي فاي أو البيانات للمتابعة.</string>
+    <string name="wifi_desc">حالة واي فاي وشبكة الهاتف</string>
+    <string name="ai_model_speed_label">وضع المعالجة والدقة</string>
+    <string name="ai_models_free_banner">جميع النماذج والأصوات مفتوحة ومجانية بالكامل من المطور قصي كاظم منديل</string>
+    <string name="ai_model_free_badge">مجاني</string>
+    <string name="ai_image_models_label">جودة تصميم الصور</string>
+    <string name="ai_image_blaze_note">جميع نماذج تصميم الصور مفتوحة ومجانية من المطور قصي كاظم منديل</string>
+    <string name="ai_active_model_label">الوضع النشط</string>
+    <string name="ai_persona_label">أسلوب الرد</string>
+    <string name="ai_voice_label">صوت القراءة</string>
+    <string name="ai_voice_preview">تجربة الصوت</string>
+    <string name="ai_voice_stop_preview">إيقاف التجربة</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_welcome_title">هلا بك • المطور قصي كاظم منديل</string>
+    <string name="chat_welcome_subtitle">اسأل براحتك بالعراقية أو الفصحى، أو أرفق صورة ومستنداً لنبدأ.</string>
+    <string name="chat_input_hint">اكتب رسالتك هنا...</string>
+    <string name="chat_send_desc">إرسال</string>
+    <string name="chat_stop_desc">إيقاف</string>
+    <string name="chat_attach_photo_desc">إرفاق صورة</string>
+    <string name="chat_camera_photo">التقاط بالكاميرا</string>
+    <string name="chat_gallery_photo">اختيار من المعرض</string>
+    <string name="chat_voice_input_desc">إملاء صوتي</string>
+    <string name="chat_voice_stop_desc">إيقاف الاستماع</string>
+    <string name="chat_voice_listening">تحدث الآن… أستمع إليك</string>
+    <string name="chat_voice_processing">جاري تحويل الصوت إلى نص…</string>
+    <string name="chat_voice_permission_needed">نحتاج إذن الميكروفون للاستماع لصوتك وتحويله إلى نص.</string>
+    <string name="chat_voice_no_match">لم أتمكن من سماع الكلام بوضوح، حاول مرة أخرى.</string>
+    <string name="chat_voice_network_error">تحقق من اتصال الإنترنت ثم أعد المحاولة.</string>
+    <string name="chat_voice_auto_send">إرسال تلقائي</string>
+    <string name="chat_voice_lang_ar">عربي</string>
+    <string name="chat_voice_lang_en">English</string>
+    <string name="chat_voice_unavailable">خدمة التعرف على الصوت غير مثبّتة على هذا الجهاز.</string>
+    <string name="chat_remove_photo_desc">إزالة الصورة</string>
+    <string name="chat_thinking">يكتب الآن...</string>
+    <string name="chat_retry">حاول مجدداً</string>
+    <string name="suggested_questions_label">أسئلة مقترحة حسب السياق</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_hero_title">أدوات المطور قصي كاظم منديل</string>
+    <string name="studio_hero_subtitle">أدوات عملية للكتابة، الترجمة، البرمجة، وتنظيم الشغل</string>
+    <string name="tool_summarize_title">تلخيص النصوص</string>
+    <string name="tool_summarize_desc">استخلاص الزبدة والنقاط والمهام المهمة</string>
+    <string name="tool_planner_title">تنظيم الخطط</string>
+    <string name="tool_planner_desc">ترتيب أي هدف إلى خطوات يومية واضحة</string>
+    <string name="tool_translate_title">الترجمة الدقيقة</string>
+    <string name="tool_translate_desc">ترجمة طبيعية تناسب السياق واللهجة</string>
+    <string name="tool_polish_title">صياغة وتحسين</string>
+    <string name="tool_polish_desc">تعديل الرسائل والمقالات بأسلوب رصين</string>
+    <string name="tool_code_title">مساعد البرمجة</string>
+    <string name="tool_code_desc">كتابة وتصحيح وشرح الأكواد البرمجية</string>
+    <string name="tool_quiz_title">بنك الأسئلة</string>
+    <string name="tool_quiz_desc">أسئلة تفاعلية سريعة للمراجعة والتقييم</string>
+    <string name="tool_image_gen_title">رسم وتصميم الصور</string>
+    <string name="tool_image_gen_desc">إنشاء أو تعديل الصور من وصفك</string>
+    <string name="tool_email_cv_title">رسائل وسيرة ذاتية</string>
+    <string name="tool_email_cv_desc">بريد رسمي، طلبات عمل، وسيرة مرتبة</string>
+    <string name="tool_study_title">حل المسائل</string>
+    <string name="tool_study_desc">شرح مسائل الرياضيات والعلوم خطوة بخطوة</string>
+    <string name="tool_idea_title">دراسة المشاريع</string>
+    <string name="tool_idea_desc">تقييم فكرة مشروعك والمخاطر وأول خطوة</string>
+    <string name="tool_fitness_title">وجبات وتمارين</string>
+    <string name="tool_fitness_desc">وجبات من مكوناتك أو جدول تمرين يومي</string>
+    <string name="back_to_tools_desc">العودة للأدوات</string>
+    <string name="studio_input_label">المحتوى أو التفاصيل</string>
+    <string name="studio_summarize_hint">الصق المقال أو النص الطويل هنا...</string>
+    <string name="studio_planner_hint">اكتب هدفك أو مشروعك (مثلاً: خطة دراسة لشهر واحد)...</string>
+    <string name="studio_translate_hint">اكتب أو الصق النص المطلوب ترجمته...</string>
+    <string name="studio_polish_hint">اكتب مسودة رسالتك لتحسين صياغتها...</string>
+    <string name="studio_code_hint">اشرح الكود المطلوب أو الصق الخطأ البرمجي...</string>
+    <string name="studio_quiz_hint">اكتب المادة أو الموضوع المطلوب للمراجعة...</string>
+    <string name="studio_image_gen_hint">اوصف الصورة أو التعديل الذي تريده...</string>
+    <string name="studio_email_hint">اكتب تفاصيل الرسالة أو خبراتك للسيرة الذاتية...</string>
+    <string name="studio_study_hint">اكتب المسألة أو السؤال الدراسي هنا...</string>
+    <string name="studio_idea_hint">اشرح فكرة مشروعك أو شغلك لتقييمها...</string>
+    <string name="studio_fitness_hint">اكتب المكونات المتوفرة عندك أو هدفك الرياضي...</string>
+    <string name="studio_message_type_label">نوع الصياغة</string>
+    <string name="idea_score_label">التقييم</string>
+    <string name="idea_strengths_label">نقاط القوة</string>
+    <string name="idea_challenges_label">التحديات</string>
+    <string name="idea_steps_label">خطوات البداية</string>
+    <string name="fitness_highlights_label">المكونات / التمارين</string>
+    <string name="fitness_steps_label">طريقة التنفيذ</string>
+    <string name="studio_code_lang_label">لغة البرمجة</string>
+    <string name="studio_image_ref_optional">إرفاق صورة للتعديل (اختياري)</string>
+    <string name="studio_image_ref_remove">إزالة الصورة المرجعية</string>
+    <string name="studio_image_generated_desc">صورة مصممة</string>
+    <string name="studio_share_image">مشاركة الصورة</string>
+    <string name="quiz_score_label">النتيجة</string>
+    <string name="studio_run_button">نفّذ الآن</string>
+    <string name="studio_target_language">اللغة المطلوبة</string>
+    <string name="studio_tone_label">النبرة والأسلوب</string>
+    <string name="summary_tldr">الخلاصة</string>
+    <string name="summary_points">النقاط المهمة</string>
+    <string name="summary_actions">الخطوات القادمة</string>
+    <string name="planner_duration">المدة المتوقعة</string>
+    <string name="planner_tip">ملاحظة مهمة</string>
+
+    <!-- Vision & Document Screen -->
+    <string name="vision_title">عدسة المطور قصي كاظم منديل</string>
+    <string name="vision_subtitle">ارفع صورة، صوّر ورقة، أو اختر ملف PDF أو Word أو نص لقراءته وتلخيصه مباشرة.</string>
+    <string name="vision_pick_photo">اختيار صورة</string>
+    <string name="vision_take_photo">كاميرا</string>
+    <string name="vision_pick_doc">PDF / Word / نص</string>
+    <string name="vision_change_photo">تغيير الصورة</string>
+    <string name="vision_change_doc">تغيير الملف</string>
+    <string name="vision_custom_question_hint">اكتب سؤالك عن الصورة أو الملف (اختياري)...</string>
+    <string name="vision_analyze_button">افحص وحلّل</string>
+    <string name="vision_empty_title">اختر صورة أو ملفاً للبدء</string>
+    <string name="vision_empty_desc">تقدر تصور كتاب أو فاتورة أو ترفع PDF و Word و TXT لاستخراج المعلومات منها.</string>
+    <string name="vision_result_title">النتيجة</string>
+
+    <!-- Errors -->
+    <string name="error_empty_input">اكتب نصاً أولاً للمتابعة.</string>
+    <string name="error_image_decode">تعذر قراءة الصورة المختارة.</string>
+
+    <!-- Built-in Arabic Keyboard -->
+    <string name="toggle_arabic_keyboard_desc">تبديل لوحة المفاتيح العربية</string>
+    <string name="arabic_keyboard_label">لوحة المفاتيح العربية</string>
+    <string name="keyboard_backspace_desc">حذف حرف</string>
+    <string name="keyboard_space_label">مسافة</string>
+    <string name="keyboard_symbols_label">١٢٣</string>
+    <string name="keyboard_letters_label">أبج</string>
+    <string name="keyboard_extra_label">تشكيل</string>
+    <string name="keyboard_english_label">EN</string>
+    <string name="keyboard_arabic_label">عربي</string>
+    <string name="keyboard_shift_desc">تبديل حالة الأحرف</string>
+
+    <!-- Code Editor & Developer Tools -->
+    <string name="code_saved_toast">تم حفظ ملف الكود بنجاح</string>
+    <string name="code_save_error_toast">تعذر حفظ ملف الكود على الجهاز</string>
+    <string name="code_copy_desc">نسخ الكود</string>
+    <string name="code_download_desc">تنزيل الكود كملف</string>
+    <string name="code_explain_steps">شرح خطوة بخطوة</string>
+    <string name="code_find_bugs">فحص الأخطاء وتحسينها</string>
+
+    <!-- Live Web Search & Hands-Free Voice -->
+    <string name="conversations_history_label">السجل</string>
+    <string name="web_search_label">بحث ويب</string>
+    <string name="web_search_sources_title">المصادر:</string>
+    <string name="hands_free_voice_label">صوت مستمر</string>
+    <string name="hands_free_voice_active">المحادثة الصوتية المستمرة مفعّلة</string>
+
+    <!-- Authentication Screen -->
+    <string name="auth_welcome_headline">منصة المطور قصي كاظم منديل للذكاء الاصطناعي</string>
+    <string name="auth_welcome_subtitle">سجّل دخولك بحساب Google لحفظ محادثاتك ومزامنتها بأمان عبر أجهزتك</string>
+    <string name="auth_feature_sync_title">مزامنة فورية للمحادثات</string>
+    <string name="auth_feature_sync_desc">احفظ سجل محادثاتك وابحث فيه وواصل من حيث توقفت على أي جهاز</string>
+    <string name="auth_feature_security_title">خصوصية وحماية كاملة</string>
+    <string name="auth_feature_security_desc">بياناتك محمية بقواعد أمان صارمة ولا يطلع عليها أي مستخدم آخر</string>
+    <string name="auth_feature_tools_title">أدوات برمجة ومستندات وبحث</string>
+    <string name="auth_feature_tools_desc">محرر أكواد، قراءة PDF و Word، بحث ويب بمصادر، ومحادثة صوتية عربية</string>
+    <string name="auth_signing_in">جاري التحقق من الحساب...</string>
+    <string name="auth_google_button">المتابعة باستخدام Google</string>
+    <string name="auth_google_security_note">التحقق يتم مباشرة عبر نظام Google الآمن ولا نطلب كلمة مرورك أبداً</string>
+    <string name="auth_error_generic">تعذر إتمام تسجيل الدخول، حاول مرة أخرى.</string>
+    <string name="auth_error_cancelled">تم إلغاء تسجيل الدخول.</string>
+    <string name="auth_error_no_account">لا يوجد حساب Google مسجل على الجهاز، أضف حساباً من إعدادات النظام.</string>
+
+    <!-- Conversations History Manager -->
+    <string name="conversations_sheet_title">سجل المحادثات</string>
+    <string name="conversations_sheet_subtitle">%1$d محادثة محفوظة سحابياً</string>
+    <string name="conversations_search_hint">ابحث في العناوين والرسائل...</string>
+    <string name="conversations_empty">لا توجد محادثات مطابقة حالياً — ابدأ محادثة جديدة وستُحفظ تلقائياً.</string>
+    <string name="conversations_rename_desc">إعادة تسمية</string>
+    <string name="conversations_delete_desc">حذف</string>
+    <string name="conversations_rename_title">إعادة تسمية المحادثة</string>
+    <string name="conversations_rename_label">عنوان المحادثة</string>
+    <string name="save_label">حفظ</string>
+    <string name="conversations_delete_title">حذف المحادثة</string>
+    <string name="conversations_delete_confirm">هل تريد حذف محادثة «%1$s» نهائياً؟</string>
+
+    <!-- Account, Profile, Privacy & Admin Console -->
+    <string name="hub_account_section">الحساب، الخصوصية، وإدارة المنصة</string>
+    <string name="account_settings_button">الحساب والخصوصية</string>
+    <string name="maintenance_banner_notice">المنصة في وضع الصيانة حالياً — بعض الميزات مقيدة لغير المشرفين.</string>
+    <string name="profile_usage_today">الاستهلاك اليومي للطلبات</string>
+    <string name="profile_assistant_name_label">اسم المساعد المخصص</string>
+    <string name="profile_language_label">لغة الرد المفضلة</string>
+    <string name="profile_cloud_sync_title">حفظ المحادثات سحابياً</string>
+    <string name="profile_cloud_sync_desc">مزامنة المحادثات بين أجهزتك تلقائياً</string>
+    <string name="profile_auto_speak_title">قراءة الردود تلقائياً</string>
+    <string name="profile_auto_speak_desc">تشغيل الصوت مباشرة عند وصول إجابة جديدة</string>
+    <string name="profile_notifications_title">التنبيهات والتحديثات</string>
+    <string name="profile_notifications_desc">إظهار الإشعارات والتنبيهات الإدارية داخل التطبيق</string>
+    <string name="profile_save_prefs">حفظ التفضيلات</string>
+    <string name="admin_console_open">فتح لوحة الإدارة</string>
+    <string name="profile_sign_out">تسجيل الخروج</string>
+    <string name="admin_console_title">لوحة تحكم المسؤول</string>
+    <string name="admin_console_subtitle">إدارة الحسابات، الحدود اليومية، الأخطاء، وسجل العمليات</string>
+</resources>
